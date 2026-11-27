@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 5 - Calculadora</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="volver" href="index.html">← Índice</a>
+
+  <div class="caja calculadora">
+    <p class="titulo">Calculadora</p>
+    <div class="fila">
+      <label for="operando1">Operador 1:</label>
+      <input type="text" id="operando1">
+    </div>
+    <div class="fila">
+      <select id="operacion">
+        <option value="">Operación</option>
+        <option value="suma">Suma</option>
+        <option value="resta">Resta</option>
+        <option value="multiplicacion">Multiplicación</option>
+        <option value="division">División</option>
+      </select>
+    </div>
+    <div class="fila">
+      <label for="operando2">Operador 2:</label>
+      <input type="text" id="operando2">
+    </div>
+    <button class="boton-ancho" onclick="calcular()">Calcular</button>
+    <div class="linea-resultado">
+      <span>Resultado:</span>
+      <span id="resultado" class="resultado"></span>
+    </div>
+  </div>
+
+  <script src="js/ej05.js"></script>
+</body>
+</html>

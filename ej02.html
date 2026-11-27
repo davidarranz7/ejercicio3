@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2 - Características pantalla</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="volver" href="index.html">← Índice</a>
+
+  <div class="caja">
+    <p class="titulo">Características de la pantalla</p>
+    <table class="tabla">
+      <tr><td>Ancho x alto:</td><td id="tamano"></td></tr>
+      <tr><td>Ancho x alto disponibles:</td><td id="disponible"></td></tr>
+      <tr><td>Profundidad de color:</td><td id="color"></td></tr>
+      <tr><td>Profundidad de píxel:</td><td id="pixel"></td></tr>
+      <tr><td>Orientación:</td><td id="orientacion"></td></tr>
+      <tr><td>Área de la página:</td><td id="interior"></td></tr>
+      <tr><td>Ventana del navegador:</td><td id="exterior"></td></tr>
+    </table>
+    <p><button class="boton-ancho" onclick="mostrarCaracteristicas()">Actualizar</button></p>
+  </div>
+
+  <script src="js/ej02.js"></script>
+</body>
+</html>

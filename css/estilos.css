@@ -1,0 +1,119 @@
+/* Estilo común, basado en los ejemplos de la hoja de ejercicios */
+body {
+  margin: 0;
+  padding: 1rem 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #000;
+  background: #fff;
+}
+
+.volver { font-size: 0.85rem; color: #666; text-decoration: none; }
+.volver:hover { text-decoration: underline; }
+
+/* Caja con borde negro que contiene cada ejercicio */
+.caja {
+  border: 1px solid #000;
+  padding: 28px 36px;
+  margin: 2rem auto;
+  width: fit-content;
+}
+
+.centrado { text-align: center; }
+
+.fila { margin-bottom: 18px; }
+
+input[type="text"], textarea {
+  font: inherit;
+  border: 1px solid #000;
+  border-radius: 0;
+  padding: 3px 5px;
+}
+
+textarea { resize: vertical; }
+
+button {
+  font: inherit;
+  background: #d9d9d9;
+  border: none;
+  padding: 6px 0;
+  cursor: pointer;
+}
+button:hover { background: #c6c6c6; }
+
+/* Botón que ocupa todo el ancho de la caja */
+.boton-ancho { display: block; width: 100%; }
+
+.resultado {
+  color: #2e64d0;
+  font-weight: bold;
+  min-height: 1.2em;
+  margin: 18px 0 0;
+}
+
+.titulo {
+  font-weight: bold;
+  text-decoration: underline;
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+/* ---------- Índice ---------- */
+.indice { list-style: none; padding: 0; margin: 0; }
+.indice li { margin: 8px 0; }
+.indice a { color: #000; text-decoration: none; }
+.indice a:hover { color: #2e64d0; text-decoration: underline; }
+
+/* ---------- Ejercicio 2 ---------- */
+.tabla { border-collapse: collapse; }
+.tabla td { padding: 4px 12px 4px 0; }
+.tabla td:last-child { font-weight: bold; }
+
+/* ---------- Ejercicio 5: calculadora ---------- */
+.calculadora { width: 270px; }
+.calculadora input[type="text"] { width: 140px; text-align: right; }
+.calculadora select {
+  font: inherit;
+  width: 100%;
+  padding: 3px 10px;
+  border: none;
+  border-radius: 12px;
+  background: #e8eaed;
+  text-align: center;
+}
+.calculadora .linea-resultado { display: flex; justify-content: space-between; margin-top: 24px; }
+.calculadora .linea-resultado .resultado { margin: 0; }
+
+/* ---------- Ejercicio 6 ---------- */
+.juego { width: 270px; }
+.juego label { font-weight: bold; }
+.juego input[type="text"] { width: 60px; text-align: center; }
+
+/* ---------- Ejercicio 7: códigos postales ---------- */
+.postal { width: 240px; }
+.postal input[type="text"] { width: 70px; }
+
+/* ---------- Ejercicio 8: inversión de cadenas ---------- */
+.invertir { width: 600px; }
+.invertir input[type="text"] { width: 250px; margin: 0 14px 0 8px; }
+.invertir button { width: 140px; }
+
+/* ---------- Ejercicios 9 y 10: texto pequeño ---------- */
+.texto-peq { font-size: 13px; }
+.texto-peq input[type="text"], .texto-peq textarea { font-size: 13px; }
+.reemplazar { width: 610px; }
+.reemplazar textarea { width: 100%; box-sizing: border-box; height: 70px; margin: 10px 0; }
+.reemplazar input[type="text"] { width: 170px; }
+.reemplazar .separacion { margin-left: 30px; }
+.reemplazar .derecha { text-align: right; margin-top: 10px; }
+.reemplazar .derecha button { width: 185px; }
+
+.contar { width: 270px; font-size: 14px; }
+.contar textarea { width: 100%; box-sizing: border-box; height: 70px; margin: 10px 0; font-size: 14px; }
+.contar input[type="text"] { width: 115px; font-size: 14px; }
+.contar button { width: 145px; }
+
+/* ---------- Ejercicio 11: cronómetro ---------- */
+.cronometro { width: 160px; }
+.cronometro .resultado { margin: 0 0 14px; }
+.cronometro button { display: block; width: 100%; margin-top: 12px; }

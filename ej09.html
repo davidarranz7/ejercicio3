@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 9 - Reemplazar subcadenas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="volver" href="index.html">← Índice</a>
+
+  <div class="caja texto-peq reemplazar">
+    <label for="texto">Introduce un texto:</label>
+    <textarea id="texto"></textarea>
+    <label for="buscar">Texto a buscar:</label>
+    <input type="text" id="buscar">
+    <label for="reemplazo" class="separacion">Reemplazar por:</label>
+    <input type="text" id="reemplazo">
+    <div class="derecha"><button onclick="reemplazar()">Reemplazar</button></div>
+    <p id="resultado" class="resultado"></p>
+  </div>
+
+  <script src="js/ej09.js"></script>
+</body>
+</html>

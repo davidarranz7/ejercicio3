@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 4 - Intercambio de información</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="volver" href="index.html">← Índice</a>
+
+  <div class="caja centrado" style="width:300px">
+    <p class="titulo">Ventana madre</p>
+    <div class="fila"><button class="boton-ancho" onclick="abrirHija()">Abrir ventana hija</button></div>
+    <label for="campoMadre">Dato recibido:</label>
+    <!-- readonly: el usuario no puede escribir en el campo, pero JavaScript sí puede cambiar su value -->
+    <input type="text" id="campoMadre" size="15" readonly>
+  </div>
+  <!-- Para que "opener" funcione, abre la página con un servidor local (Live Server) y no con file:// -->
+
+  <script src="js/ej04.js"></script>
+</body>
+</html>
