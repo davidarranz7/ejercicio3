@@ -19,4 +19,11 @@
 function invertir() {
   // Escribe aquí tu código
 
+  const candena = document.getElementById("cadena").value;
+  let invertido ="";
+  for (let i = candena.length-1; i >=0; i--){
+      const element = candena.charAt(i);
+      invertido+=element;
+  }
+document.getElementById("resultado").textContent = invertido
 }

@@ -20,13 +20,26 @@
 // =====================================================================
 
 const URL_GOOGLE = "https://www.google.com";
+let ventana = null;
 
 function abrirVentana() {
   // Escribe aquí tu código
+ ventana = window.open(URL_GOOGLE,"VentanaNueva","width=300,height=500");
+ const mensaje = document.getElementById("mensaje");
+
+ if(ventana === null) {
+  mensaje.textContent = "El navegador bloquea la ventana";
+ }else {
+  mensaje.textContent = "ventana abierta correctamente";
+ }
 
 }
 
 function cerrarVentana() {
   // Escribe aquí tu código
+  if(ventana){
+    ventana.close();
+    mensaje.textContent = "Ventana cerrada correctamente"
+  }
 
 }

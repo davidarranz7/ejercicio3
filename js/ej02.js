@@ -28,7 +28,16 @@ function mostrarCaracteristicas() {
   tamano.textContent = `${screen.width} × ${screen.height} px`;
   const disponible = document.getElementById("disponible");
   disponible.textContent = `${screen.availWidth} × ${screen.availHeight} px`;
-
+  const color = document.getElementById("color");
+  color.textContent = `${screen.colorDepth}bits`
+  const pixel = document.getElementById("pixel");
+  pixel.textContent = `${screen.pixelDepth}bits`;
+  const orientacion = document.getElementById("orientacion");
+  orientacion.textContent = `${screen.orientation.type.startsWith("landscape") ? "horizontal" : "Vertical"}`;
+  const interior = document.getElementById("interior");
+  interior.textContent = `${window.innerWidth}x${window.innerHeight}`
+  const exterior = document.getElementById("exterior");
+  exterior.textContent = `${window.outerWidth}x${window.outerHeight}`
 
 }
 

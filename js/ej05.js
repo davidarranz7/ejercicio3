@@ -25,4 +25,23 @@
 function calcular() {
   // Escribe aquí tu código
 
+  const numero1 = Number(document.getElementById("operando1").value);
+  const operacion = document.getElementById("operacion").value;
+  const numero2 = Number(document.getElementById("operando2").value);
+  let resultado = 0;
+
+  if(operacion == "suma"){
+    resultado = numero1 + numero2;
+    document.getElementById("resultado").textContent = resultado
+  }else if(operacion == "resta"){
+    resultado = numero1 - numero2;
+    document.getElementById("resultado").textContent = resultado
+  }else if(operacion == "multiplicacion"){
+    resultado = numero1 * numero2;
+    document.getElementById("resultado").textContent = resultado
+  }else if(operacion == "division"){
+    resultado = numero1 / numero2;
+    document.getElementById("resultado").textContent = resultado
+  }
+
 }

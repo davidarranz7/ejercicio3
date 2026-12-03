@@ -20,5 +20,12 @@
 
 function enviarAMadre() {
   // Escribe aquí tu código
+  const campoHija = document.getElementById("campoHija");
+  const dato = campoHija.value;
+
+  if(opener){
+    opener.document.getElementById("campoMadre").value =
+    document.getElementById("campoHija").value;
+  }
 
 }

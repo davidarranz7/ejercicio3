@@ -43,5 +43,22 @@
 
 function ubicar() {
   // Escribe aquí tu código
-
+  const codigo= document.getElementById("codigo").value;
+  const digitos="0123456789";
+  if (codigo.length !== 5){
+    document.getElementById("resultado").textContent = "Necesita tener ";
+    return;
+  }
+    for (let i = 0; i < codigo.length; i++) {
+      const caracter = codigo.charAt(i);
+      if(!digitos.includes(caracter)){
+        document.getElementById("resultado").textContent = "codigo no valido ";
+      }
+    }
+    const provincia = codigo.substring(0,2);
+    if (provincia === "36" || provincia === "15") {
+    document.getElementById("resultado").textContent = "Galicia";
 }
+  }
+
+

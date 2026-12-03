@@ -30,7 +30,12 @@
 // https://developer.mozilla.org/es/docs/Web/HTML/Attributes/readonly
 // ---------------------------------------------------------------------
 
+let hija = null;
 function abrirHija() {
   // Escribe aquí tu código
+  
+  hija = window.open("ej04-hija.html","ventanaHija","width=300,height=500");
+
+
 
 }
